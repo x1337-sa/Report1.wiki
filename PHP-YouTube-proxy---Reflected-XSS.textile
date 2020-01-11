@@ -1,4 +1,4 @@
-Welcome to the Report1!
+Welcome to Report1!
 
 The vulnerability was discovered in 2016
 
